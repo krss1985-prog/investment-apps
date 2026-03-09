@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+*.egg-info/
+*.egg
+
+# Environments
+.venv/
+venv/
+ENV/
+
+# Data/cache
+_cache_prices/
+data_cache/
+
+# Logs and temp
+*.log
+*.tmp
+tmp_*.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/

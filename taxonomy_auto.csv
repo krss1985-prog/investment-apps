@@ -1,0 +1,32 @@
+ticker,name,sector,subsector,region
+HD,"Home Depot, Inc. (The)",Consumer Cyclical,Home Improvement Retail,United States
+MSFT,Microsoft Corporation,Technology,Software - Infrastructure,United States
+MDLZ,"Mondelez International, Inc.",Consumer Defensive,Confectioners,United States
+UNH,UnitedHealth Group Incorporated,Healthcare,Healthcare Plans,United States
+COST,Costco Wholesale Corporation,Consumer Defensive,Discount Stores,United States
+TSLA,"Tesla, Inc.",Consumer Cyclical,Auto Manufacturers,United States
+CSCO,"Cisco Systems, Inc.",Technology,Communication Equipment,United States
+QCOM,QUALCOMM Incorporated,Technology,Semiconductors,United States
+ISRG,"Intuitive Surgical, Inc.",Healthcare,Medical Instruments & Supplies,United States
+BRK-B,Berkshire Hathaway Inc. New,Financial Services,Insurance - Diversified,United States
+ADBE,Adobe Inc.,Technology,Software - Application,United States
+TMUS,"T-Mobile US, Inc.",Communication Services,Telecom Services,United States
+V,Visa Inc.,Financial Services,Credit Services,United States
+SBUX,Starbucks Corporation,Consumer Cyclical,Restaurants,United States
+AAPL,Apple Inc.,Technology,Consumer Electronics,United States
+MA,Mastercard Incorporated,Financial Services,Credit Services,United States
+PG,Procter & Gamble Company (The),Consumer Defensive,Household & Personal Products,United States
+LLY,Eli Lilly and Company,Healthcare,Drug Manufacturers - General,United States
+INTC,Intel Corporation,Technology,Semiconductors,United States
+MRK,"Merck & Company, Inc.",Healthcare,Drug Manufacturers - General,United States
+GOOGL,Alphabet Inc.,Communication Services,Internet Content & Information,United States
+TXN,Texas Instruments Incorporated,Technology,Semiconductors,United States
+PEP,"Pepsico, Inc.",Consumer Defensive,Beverages - Non-Alcoholic,United States
+AVGO,Broadcom Inc.,Technology,Semiconductors,United States
+META,"Meta Platforms, Inc.",Communication Services,Internet Content & Information,United States
+AMZN,"Amazon.com, Inc.",Consumer Cyclical,Internet Retail,United States
+AMGN,Amgen Inc.,Healthcare,Drug Manufacturers - General,United States
+JPM,JP Morgan Chase & Co.,Financial Services,Banks - Diversified,United States
+CRM,"Salesforce, Inc.",Technology,Software - Application,United States
+NVDA,NVIDIA Corporation,Technology,Semiconductors,United States
+GILD,"Gilead Sciences, Inc.",Healthcare,Drug Manufacturers - General,United States

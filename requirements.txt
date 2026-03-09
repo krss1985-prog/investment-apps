@@ -1,0 +1,13 @@
+streamlit>=1.34
+pandas>=2.0
+numpy>=1.24
+yfinance>=0.2.40
+scipy>=1.10
+python-dateutil>=2.8
+tqdm>=4.66
+
+# Astro layer (pick ONE; we default to Swiss Ephemeris)
+pyswisseph>=2.10.3.post1
+
+# Optional: for faster table scrape + html parsing
+lxml>=4.9

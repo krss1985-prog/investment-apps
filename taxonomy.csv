@@ -1,0 +1,10 @@
+ticker,name,sector,subsector,commodity_link,value_chain_stage,region
+GDX,VanEck Gold Miners ETF,Materials,Metals & Mining,Gold,Upstream,Global
+NEM,Newmont Corporation,Materials,Gold,Gold,Upstream,US
+GOLD,Barrick Gold,Materials,Gold,Gold,Upstream,Global
+FNV,Franco-Nevada,Materials,Royalty & Streaming,Gold,Midstream,Canada
+WPM,Wheaton Precious Metals,Materials,Royalty & Streaming,Gold,Midstream,Canada
+GLD,SPDR Gold Shares,Financials,ETF,Gold,Downstream,US
+XOM,Exxon Mobil,Energy,Integrated Oil & Gas,Oil,Downstream,US
+SLB,SLB,Energy,Oilfield Services,Oil,Upstream,Global
+ENB,Enbridge,Energy,Midstream,Oil,Midstream,Canada

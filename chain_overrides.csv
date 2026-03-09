@@ -1,0 +1,921 @@
+ticker;commodity_link;value_chain_stage;yf_ticker;name;region;sector;subsector
+# =========================
+# OIL — Upstream (E&P)
+XOM;Oil;Upstream;XOM;Exxon Mobil;US;Energy;Integrated Oil & Gas
+CVX;Oil;Upstream;CVX;Chevron;US;Energy;Integrated Oil & Gas
+COP;Oil;Upstream;COP;ConocoPhillips;US;Energy;E&P
+OXY;Oil;Upstream;OXY;Occidental;US;Energy;E&P
+EOG;Oil;Upstream;EOG;EOG Resources;US;Energy;E&P
+PXD;Oil;Upstream;PXD;Pioneer Natural Resources;US;Energy;E&P
+DVN;Oil;Upstream;DVN;Devon Energy;US;Energy;E&P
+APA;Oil;Upstream;APA;APA Corp;US;Energy;E&P
+HES;Oil;Upstream;HES;Hess;US;Energy;E&P
+MRO;Oil;Upstream;MRO;Marathon Oil;US;Energy;E&P
+CNQ;Oil;Upstream;CNQ.TO;Canadian Natural;CA;Energy;E&P
+SU;Oil;Upstream;SU.TO;Suncor;CA;Energy;Integrated Oil & Gas
+CVE;Oil;Upstream;CVE.TO;Cenovus;CA;Energy;E&P
+OVV;Oil;Upstream;OVV;Ovintiv;US/CA;Energy;E&P
+EQNR;Oil;Upstream;EQNR.OL;Equinor;NO;Energy;Integrated Oil & Gas
+VAR;Oil;Upstream;VAR.OL;Vår Energi;NO;Energy;E&P
+AKRBP;Oil;Upstream;AKRBP.OL;Aker BP;NO;Energy;E&P
+DNO;Oil;Upstream;DNO.OL;DNO;NO;Energy;E&P
+BWE;Oil;Upstream;BWE.OL;BW Energy;NO;Energy;E&P
+PEN;Oil;Upstream;PEN.OL;Panoro Energy;NO;Energy;E&P
+BP;Oil;Upstream;BP;BP plc;UK;Energy;Integrated Oil & Gas
+SHEL;Oil;Upstream;SHEL;Shell;UK;Energy;Integrated Oil & Gas
+TTE;Oil;Upstream;TTE;TotalEnergies;EU;Energy;Integrated Oil & Gas
+EQNR-ADR;Oil;Upstream;EQNR;Equinor ADR;US;Energy;Integrated Oil & Gas
+
+# OIL — Midstream (pipelines/transport/LNG)
+KMI;Oil;Midstream;KMI;Kinder Morgan;US;Energy;Midstream
+WMB;Oil;Midstream;WMB;Williams;US;Energy;Midstream
+ET;Oil;Midstream;ET;Energy Transfer;US;Energy;Midstream
+EPD;Oil;Midstream;EPD;Enterprise Products;US;Energy;Midstream
+MPLX;Oil;Midstream;MPLX;MPLX;US;Energy;Midstream
+ENB;Oil;Midstream;ENB.TO;Enbridge;CA;Energy;Midstream
+TRP;Oil;Midstream;TRP.TO;TC Energy;CA;Energy;Midstream
+PLUGMID;Oil;Midstream;FLNG;FLEX LNG;NO/Global;Energy;LNG Shipping
+GOLAR;Oil;Midstream;GLNG;Golar LNG;NO/Global;Energy;LNG
+SDRL;Oil;Midstream;SDRL.OL;Seadrill;NO;Energy;Offshore Drilling
+
+# OIL — Downstream (refining/marketing)
+VLO;Oil;Downstream;VLO;Valero;US;Energy;Refining
+MPC;Oil;Downstream;MPC;Marathon Petroleum;US;Energy;Refining
+PSX;Oil;Downstream;PSX;Phillips 66;US;Energy;Refining
+HFC;Oil;Downstream;DK;Delek US;US;Energy;Refining/Marketing
+BASF-ENER;Oil;Downstream;BAS.DE;BASF;DE;Materials;Chemicals
+SOLB;Oil;Downstream;SOLB.BR;Solvay;BE;Materials;Chemicals
+
+# OIL — Services (often leads early-cycle too)
+SLB;Oil;Upstream;SLB;SLB;US;Energy;Oilfield Services
+HAL;Oil;Upstream;HAL;Halliburton;US;Energy;Oilfield Services
+BKR;Oil;Upstream;BKR;Baker Hughes;US;Energy;Oilfield Services
+NOV;Oil;Upstream;NOV;NOV;US;Energy;Oilfield Services
+TEN;Oil;Upstream;TEN.OL;TGS;NO;Energy;Oil Services
+SUBC;Oil;Upstream;SUBC.OL;Subsea 7;NO;Energy;Oilfield Services
+
+# =========================
+# NATGAS — Upstream
+EQT;NatGas;Upstream;EQT;EQT Corp;US;Energy;E&P
+CHK;NatGas;Upstream;CHK;Chesapeake;US;Energy;E&P
+SWN;NatGas;Upstream;SWN;Southwestern;US;Energy;E&P
+AR;NatGas;Upstream;AR;Antero Resources;US;Energy;E&P
+RRC;NatGas;Upstream;RRC;Range Resources;US;Energy;E&P
+COG;NatGas;Upstream;COG;Cabot (Coterra legacy);US;Energy;E&P
+CTRA;NatGas;Upstream;CTRA;Coterra;US;Energy;E&P
+CNX;NatGas;Upstream;CNX;CNX Resources;US;Energy;E&P
+TOU;NatGas;Upstream;TOU.TO;Tourmaline;CA;Energy;E&P
+PEY;NatGas;Upstream;PEY.TO;Peyto;CA;Energy;E&P
+
+# NATGAS — Midstream / LNG
+LNG;NatGas;Midstream;LNG;Cheniere;US;Energy;LNG
+KMI-G;NatGas;Midstream;KMI;Kinder Morgan;US;Energy;Midstream
+WMB-G;NatGas;Midstream;WMB;Williams;US;Energy;Midstream
+ET-G;NatGas;Midstream;ET;Energy Transfer;US;Energy;Midstream
+EPD-G;NatGas;Midstream;EPD;Enterprise Products;US;Energy;Midstream
+FLNG;NatGas;Midstream;FLNG.OL;FLEX LNG;NO;Energy;LNG Shipping
+BWLP;NatGas;Midstream;BWLPG.OL;BW LPG;NO;Energy;LPG Shipping
+
+# NATGAS — Downstream (utilities)
+NEE;NatGas;Downstream;NEE;NextEra;US;Utilities;Electric Utilities
+DUK;NatGas;Downstream;DUK;Duke Energy;US;Utilities;Electric Utilities
+SO;NatGas;Downstream;SO;Southern Co;US;Utilities;Electric Utilities
+NGG;NatGas;Downstream;NGG;National Grid;UK;Utilities;Utilities
+RWE;NatGas;Downstream;RWE.DE;RWE;DE;Utilities;Utilities
+ENGI;NatGas;Downstream;ENGI.PA;Engie;FR;Utilities;Utilities
+EDP;NatGas;Downstream;EDP.LS;EDP;PT;Utilities;Utilities
+
+# =========================
+# GOLD — Upstream (miners)
+NEM;Gold;Upstream;NEM;Newmont;US;Materials;Gold
+GOLD;Gold;Upstream;GOLD;Barrick;US/CA;Materials;Gold
+AEM;Gold;Upstream;AEM;Agnico Eagle;US/CA;Materials;Gold
+KGC;Gold;Upstream;KGC;Kinross;US/CA;Materials;Gold
+AU;Gold;Upstream;AU;AngloGold Ashanti;Global;Materials;Gold
+GFI;Gold;Upstream;GFI;Gold Fields;Global;Materials;Gold
+HMY;Gold;Upstream;HMY;Harmony;Global;Materials;Gold
+BTG;Gold;Upstream;BTG;B2Gold;CA;Materials;Gold
+WPM;Gold;Upstream;WPM;Wheaton Precious Metals;CA;Materials;Streaming/Royalties
+FNV;Gold;Upstream;FNV;Franco-Nevada;CA;Materials;Streaming/Royalties
+AGI;Gold;Upstream;AGI;Alamos Gold;CA;Materials;Gold
+SSRM;Gold;Upstream;SSRM;SSR Mining;CA;Materials;Gold
+EDV;Gold;Upstream;EDV.TO;Endeavour Mining;UK/CA;Materials;Gold
+ANG;Gold;Upstream;ANG.JO;AngloGold (JSE line);ZA;Materials;Gold
+
+# GOLD — Midstream (equipment/metals services proxies)
+RMD;Gold;Midstream;RSG.L;Randgold legacy proxy;UK;Materials;Metals Services
+NTR;Gold;Midstream;NTR;Nutrien (materials proxy);US/CA;Materials;Materials
+
+# GOLD — Downstream (bullion/ETFs)
+GLD;Gold;Downstream;GLD;SPDR Gold Shares;US;ETF;Gold
+IAU;Gold;Downstream;IAU;iShares Gold Trust;US;ETF;Gold
+PHYS;Gold;Downstream;PHYS;Sprott Physical Gold;US/CA;ETF;Gold
+SGOL;Gold;Downstream;SGOL;Aberdeen Physical Gold;US;ETF;Gold
+SGLN;Gold;Downstream;SGLN.L;iShares Physical Gold (UCITS);UK/EU;ETF;Gold
+GDX;Gold;Upstream;GDX;VanEck Gold Miners ETF;US;ETF;Gold Miners
+GDXJ;Gold;Upstream;GDXJ;VanEck Junior Gold Miners;US;ETF;Gold Miners
+
+# =========================
+# SILVER — Upstream
+PAAS;Silver;Upstream;PAAS;Pan American Silver;CA;Materials;Silver
+AG;Silver;Upstream;AG;First Majestic;CA;Materials;Silver
+HL;Silver;Upstream;HL;Hecla;US;Materials;Silver
+FSM;Silver;Upstream;FSM;Fortuna Mining;CA;Materials;Precious Metals
+MAG;Silver;Upstream;MAG;MAG Silver;CA;Materials;Silver
+SILJ;Silver;Upstream;SILJ;Junior Silver Miners ETF;US;ETF;Silver Miners
+SIL;Silver;Upstream;SIL;Global X Silver Miners ETF;US;ETF;Silver Miners
+
+# SILVER — Downstream (ETFs)
+SLV;Silver;Downstream;SLV;iShares Silver Trust;US;ETF;Silver
+PSLV;Silver;Downstream;PSLV;Sprott Physical Silver;US/CA;ETF;Silver
+
+# =========================
+# COPPER — Upstream (miners)
+FCX;Copper;Upstream;FCX;Freeport-McMoRan;US;Materials;Copper
+SCCO;Copper;Upstream;SCCO;Southern Copper;US;Materials;Copper
+TECK;Copper;Upstream;TECK;Teck Resources;CA;Materials;Base Metals
+HBM;Copper;Upstream;HBM;Hudbay;CA;Materials;Copper
+TRQ;Copper;Upstream;TRQ;Turquoise Hill;CA;Materials;Copper
+LUN;Copper;Upstream;LUN.TO;Lundin Mining;CA;Materials;Copper
+FM;Copper;Upstream;FM.TO;First Quantum;CA;Materials;Copper
+IVN;Copper;Upstream;IVN.TO;Ivanhoe Mines;CA;Materials;Copper
+ANTO;Copper;Upstream;ANTO.L;Antofagasta;UK;Materials;Copper
+GLEN;Copper;Upstream;GLEN.L;Glencore;UK;Materials;Base Metals
+BHP;Copper;Upstream;BHP;BHP;AU/Global;Materials;Diversified
+RIO;Copper;Upstream;RIO;Rio Tinto;UK/Global;Materials;Diversified
+BOL;Copper;Upstream;BOL.ST;Boliden;SE;Materials;Metals & Mining
+
+# COPPER — Midstream (metals/mining baskets)
+XME;Copper;Midstream;XME;SPDR Metals & Mining ETF;US;ETF;Metals & Mining
+COPX;Copper;Midstream;COPX;Global X Copper Miners ETF;US;ETF;Copper Miners
+PICK;Copper;Midstream;PICK;iShares Global Metals & Mining;US;ETF;Metals & Mining
+
+# COPPER — Downstream (electrical / industrial demand proxy)
+ETN;Copper;Downstream;ETN;Eaton;US;Industrials;Electrical Equipment
+EMR;Copper;Downstream;EMR;Emerson;US;Industrials;Industrial
+HUBB;Copper;Downstream;HUBB;Hubbell;US;Industrials;Electrical
+SIEM;Copper;Downstream;SIE.DE;Siemens;DE;Industrials;Industrial
+ABB;Copper;Downstream;ABBN.SW;ABB Ltd;CH;Industrials;Electrical
+PRY;Copper;Downstream;PRY.MI;Prysmian;IT;Industrials;Wires & Cables
+NKT;Copper;Downstream;NKT.CO;NKT;DK;Industrials;Cables
+
+# =========================
+# URANIUM — Upstream
+CCJ;Uranium;Upstream;CCJ;Cameco;CA;Energy;Uranium
+UEC;Uranium;Upstream;UEC;Uranium Energy Corp;US;Energy;Uranium
+UUUU;Uranium;Upstream;UUUU;Energy Fuels;US;Energy;Uranium
+DNN;Uranium;Upstream;DNN;Denison Mines;CA;Energy;Uranium
+NXE;Uranium;Upstream;NXE;NexGen Energy;CA;Energy;Uranium
+PALAF;Uranium;Upstream;PDN.AX;Paladin Energy;AU;Energy;Uranium
+BOE;Uranium;Upstream;BOE.AX;Boss Energy;AU;Energy;Uranium
+LOT;Uranium;Upstream;LOT.AX;Lotus Resources;AU;Energy;Uranium
+
+# URANIUM — Midstream (fuel cycle / baskets)
+URA;Uranium;Midstream;URA;Global X Uranium ETF;US;ETF;Uranium
+URNM;Uranium;Midstream;URNM;Sprott Uranium Miners ETF;US;ETF;Uranium
+SRUUF;Uranium;Downstream;U.UN.TO;Sprott Physical Uranium Trust;CA;ETF;Uranium
+
+# URANIUM — Downstream (utilities/nuclear operators proxies)
+CEG;Uranium;Downstream;CEG;Constellation Energy;US;Utilities;Power
+EDR;Uranium;Downstream;EDF.PA;EDF;FR;Utilities;Utilities
+EON;Uranium;Downstream;EOAN.DE;E.ON;DE;Utilities;Utilities
+
+# =========================
+# BROAD ENERGY / SERVICES ETFs (optional helpers)
+XLE;Oil;Midstream;XLE;Energy Select Sector SPDR;US;ETF;Energy
+XOP;Oil;Upstream;XOP;SPDR Oil & Gas E&P;US;ETF;E&P
+OIH;Oil;Upstream;OIH;VanEck Oil Services;US;ETF;Services
+IEO;Oil;Upstream;IEO;iShares US Oil & Gas E&P;US;ETF;E&P
+AMLP;Oil;Midstream;AMLP;Alerian MLP ETF;US;ETF;Midstream
+
+# =========================
+# EURONEXT AMSTERDAM
+SHELL;Oil;Upstream;SHELL.AS;Shell;NL;Energy;Integrated Oil & Gas
+
+# =========================
+# EURONEXT LISBON
+EDP;NatGas;Downstream;EDP.LS;EDP;PT;Utilities;Utilities
+
+# =========================
+# UCITS ETFs
+IUES;Oil;Midstream;IUES.L;iShares US Energy Sector (UCITS);UK/EU;ETF;Energy
+EXE;Oil;Midstream;EXE.PA;Energy UCITS (Euronext listing);EU;ETF;Energy
+# =========================
+# OIL — Upstream (E&P)
+AMLP;Oil;Midstream;AMLP;Alerian MLP ETF;US;ETF;Midstream
+
+# =========================
+# OSLO BORS (NORWAY) — OIL / GAS / SERVICES
+EQNR;Oil;Upstream;EQNR.OL;Equinor;NO;Energy;Integrated Oil & Gas
+VAR;Oil;Upstream;VAR.OL;Vår Energi;NO;Energy;E&P
+AKRBP;Oil;Upstream;AKRBP.OL;Aker BP;NO;Energy;E&P
+DNO;Oil;Upstream;DNO.OL;DNO;NO;Energy;E&P
+BWE;Oil;Upstream;BWE.OL;BW Energy;NO;Energy;E&P
+PEN;Oil;Upstream;PEN.OL;Panoro Energy;NO;Energy;E&P
+
+SUBC;Oil;Upstream;SUBC.OL;Subsea 7;NO;Energy;Oilfield Services
+TGS;Oil;Upstream;TGS.OL;TGS;NO;Energy;Oil Services
+SDRL;Oil;Midstream;SDRL.OL;Seadrill;NO;Energy;Offshore Drilling
+
+# NATGAS / LNG-ish proxies on Oslo (shipping)
+FLNG;NatGas;Midstream;FLNG.OL;FLEX LNG;NO;Energy;LNG Shipping
+BWLP;NatGas;Midstream;BWLPG.OL;BW LPG;NO;Energy;LPG Shipping
+
+# =========================
+# EURONEXT PARIS — ENERGY / UTILITIES (good for downstream/late-cycle)
+ENGI;NatGas;Downstream;ENGI.PA;Engie;FR;Utilities;Utilities
+EDF;Uranium;Downstream;EDF.PA;EDF;FR;Utilities;Utilities
+TTE;Oil;Upstream;TTE.PA;TotalEnergies;FR;Energy;Integrated Oil & Gas
+
+# =========================
+# EURONEXT AMSTERDAM — OIL / UTILITIES / MATERIALS
+SHELL;Oil;Upstream;SHELL.AS;Shell;NL;Energy;Integrated Oil & Gas
+
+# =========================
+# EURONEXT BRUSSELS — MATERIALS (fert/chem as macro commodity proxy)
+SOLB;Oil;Downstream;SOLB.BR;Solvay;BE;Materials;Chemicals
+
+# =========================
+# EURONEXT LISBON — UTILITIES
+EDP;NatGas;Downstream;EDP.LS;EDP;PT;Utilities;Utilities
+
+# =========================
+# UCITS ETF MAPPINGS (Euronext + Oslo where relevant)
+# NOTE: UCITS tickers can differ by exchange/currency share class.
+# Put your exact traded ticker in "ticker" and the Yahoo symbol in "yf_ticker".
+
+# Gold UCITS (examples – replace with your exact share class if different)
+SGLN;Gold;Downstream;SGLN.L;iShares Physical Gold (UCITS);UK/EU;ETF;Gold
+
+# Energy UCITS (examples)
+IUES;Oil;Midstream;IUES.L;iShares US Energy Sector (UCITS);UK/EU;ETF;Energy
+
+# Broad Europe Energy/Materials UCITS (placeholders)
+EXE;Oil;Midstream;EXE.PA;Energy UCITS (Euronext listing);EU;ETF;Energy
+XOM;Oil;Upstream;XOM;Exxon Mobil;US;Energy;Integrated Oil & Gas
+CVX;Oil;Upstream;CVX;Chevron;US;Energy;Integrated Oil & Gas
+COP;Oil;Upstream;COP;ConocoPhillips;US;Energy;E&P
+OXY;Oil;Upstream;OXY;Occidental;US;Energy;E&P
+EOG;Oil;Upstream;EOG;EOG Resources;US;Energy;E&P
+PXD;Oil;Upstream;PXD;Pioneer Natural Resources;US;Energy;E&P
+DVN;Oil;Upstream;DVN;Devon Energy;US;Energy;E&P
+APA;Oil;Upstream;APA;APA Corp;US;Energy;E&P
+HES;Oil;Upstream;HES;Hess;US;Energy;E&P
+MRO;Oil;Upstream;MRO;Marathon Oil;US;Energy;E&P
+CNQ;Oil;Upstream;CNQ.TO;Canadian Natural;CA;Energy;E&P
+SU;Oil;Upstream;SU.TO;Suncor;CA;Energy;Integrated Oil & Gas
+CVE;Oil;Upstream;CVE.TO;Cenovus;CA;Energy;E&P
+OVV;Oil;Upstream;OVV;Ovintiv;US/CA;Energy;E&P
+EQNR;Oil;Upstream;EQNR.OL;Equinor;NO;Energy;Integrated Oil & Gas
+VAR;Oil;Upstream;VAR.OL;Vår Energi;NO;Energy;E&P
+AKRBP;Oil;Upstream;AKRBP.OL;Aker BP;NO;Energy;E&P
+DNO;Oil;Upstream;DNO.OL;DNO;NO;Energy;E&P
+BP;Oil;Upstream;BP;BP plc;UK;Energy;Integrated Oil & Gas
+SHEL;Oil;Upstream;SHEL;Shell;UK;Energy;Integrated Oil & Gas
+TTE;Oil;Upstream;TTE;TotalEnergies;EU;Energy;Integrated Oil & Gas
+EQNR-ADR;Oil;Upstream;EQNR;Equinor ADR;US;Energy;Integrated Oil & Gas
+
+# OIL — Midstream (pipelines/transport/LNG)
+KMI;Oil;Midstream;KMI;Kinder Morgan;US;Energy;Midstream
+WMB;Oil;Midstream;WMB;Williams;US;Energy;Midstream
+ET;Oil;Midstream;ET;Energy Transfer;US;Energy;Midstream
+EPD;Oil;Midstream;EPD;Enterprise Products;US;Energy;Midstream
+MPLX;Oil;Midstream;MPLX;MPLX;US;Energy;Midstream
+ENB;Oil;Midstream;ENB.TO;Enbridge;CA;Energy;Midstream
+TRP;Oil;Midstream;TRP.TO;TC Energy;CA;Energy;Midstream
+PLUGMID;Oil;Midstream;FLNG;FLEX LNG;NO/Global;Energy;LNG Shipping
+GOLAR;Oil;Midstream;GLNG;Golar LNG;NO/Global;Energy;LNG
+
+# OIL — Downstream (refining/marketing)
+VLO;Oil;Downstream;VLO;Valero;US;Energy;Refining
+MPC;Oil;Downstream;MPC;Marathon Petroleum;US;Energy;Refining
+PSX;Oil;Downstream;PSX;Phillips 66;US;Energy;Refining
+HFC;Oil;Downstream;DK;Delek US;US;Energy;Refining/Marketing
+BASF-ENER;Oil;Downstream;BAS.DE;BASF;DE;Materials;Chemicals
+
+# OIL — Services (often leads early-cycle too)
+SLB;Oil;Upstream;SLB;SLB;US;Energy;Oilfield Services
+HAL;Oil;Upstream;HAL;Halliburton;US;Energy;Oilfield Services
+BKR;Oil;Upstream;BKR;Baker Hughes;US;Energy;Oilfield Services
+NOV;Oil;Upstream;NOV;NOV;US;Energy;Oilfield Services
+TEN;Oil;Upstream;TEN.OL;TGS;NO;Energy;Oil Services
+
+# =========================
+# NATGAS — Upstream
+EQT;NatGas;Upstream;EQT;EQT Corp;US;Energy;E&P
+CHK;NatGas;Upstream;CHK;Chesapeake;US;Energy;E&P
+SWN;NatGas;Upstream;SWN;Southwestern;US;Energy;E&P
+AR;NatGas;Upstream;AR;Antero Resources;US;Energy;E&P
+RRC;NatGas;Upstream;RRC;Range Resources;US;Energy;E&P
+COG;NatGas;Upstream;COG;Cabot (Coterra legacy);US;Energy;E&P
+CTRA;NatGas;Upstream;CTRA;Coterra;US;Energy;E&P
+CNX;NatGas;Upstream;CNX;CNX Resources;US;Energy;E&P
+TOU;NatGas;Upstream;TOU.TO;Tourmaline;CA;Energy;E&P
+PEY;NatGas;Upstream;PEY.TO;Peyto;CA;Energy;E&P
+
+# NATGAS — Midstream / LNG
+LNG;NatGas;Midstream;LNG;Cheniere;US;Energy;LNG
+KMI-G;NatGas;Midstream;KMI;Kinder Morgan;US;Energy;Midstream
+WMB-G;NatGas;Midstream;WMB;Williams;US;Energy;Midstream
+ET-G;NatGas;Midstream;ET;Energy Transfer;US;Energy;Midstream
+EPD-G;NatGas;Midstream;EPD;Enterprise Products;US;Energy;Midstream
+
+# NATGAS — Downstream (utilities as “late-cycle” gas demand proxy)
+NEE;NatGas;Downstream;NEE;NextEra;US;Utilities;Electric Utilities
+DUK;NatGas;Downstream;DUK;Duke Energy;US;Utilities;Electric Utilities
+SO;NatGas;Downstream;SO;Southern Co;US;Utilities;Electric Utilities
+NGG;NatGas;Downstream;NGG;National Grid;UK;Utilities;Utilities
+RWE;NatGas;Downstream;RWE.DE;RWE;DE;Utilities;Utilities
+
+# =========================
+# GOLD — Upstream (miners)
+NEM;Gold;Upstream;NEM;Newmont;US;Materials;Gold
+GOLD;Gold;Upstream;GOLD;Barrick;US/CA;Materials;Gold
+AEM;Gold;Upstream;AEM;Agnico Eagle;US/CA;Materials;Gold
+KGC;Gold;Upstream;KGC;Kinross;US/CA;Materials;Gold
+AU;Gold;Upstream;AU;AngloGold Ashanti;Global;Materials;Gold
+GFI;Gold;Upstream;GFI;Gold Fields;Global;Materials;Gold
+HMY;Gold;Upstream;HMY;Harmony;Global;Materials;Gold
+BTG;Gold;Upstream;BTG;B2Gold;CA;Materials;Gold
+WPM;Gold;Upstream;WPM;Wheaton Precious Metals;CA;Materials;Streaming/Royalties
+FNV;Gold;Upstream;FNV;Franco-Nevada;CA;Materials;Streaming/Royalties
+AGI;Gold;Upstream;AGI;Alamos Gold;CA;Materials;Gold
+SSRM;Gold;Upstream;SSRM;SSR Mining;CA;Materials;Gold
+EDV;Gold;Upstream;EDV.TO;Endeavour Mining;UK/CA;Materials;Gold
+ANG;Gold;Upstream;ANG.JO;AngloGold (JSE line);ZA;Materials;Gold
+
+# GOLD — Midstream (equipment/metals services proxies)
+RMD;Gold;Midstream;RSG.L;Randgold legacy proxy;UK;Materials;Metals Services
+NTR;Gold;Midstream;NTR;Nutrien (materials proxy);US/CA;Materials;Materials
+
+# GOLD — Downstream (bullion/ETFs)
+GLD;Gold;Downstream;GLD;SPDR Gold Shares;US;ETF;Gold
+IAU;Gold;Downstream;IAU;iShares Gold Trust;US;ETF;Gold
+PHYS;Gold;Downstream;PHYS;Sprott Physical Gold;US/CA;ETF;Gold
+SGOL;Gold;Downstream;SGOL;Aberdeen Physical Gold;US;ETF;Gold
+GDX;Gold;Upstream;GDX;VanEck Gold Miners ETF;US;ETF;Gold Miners
+GDXJ;Gold;Upstream;GDXJ;VanEck Junior Gold Miners;US;ETF;Gold Miners
+
+# =========================
+# SILVER — Upstream
+PAAS;Silver;Upstream;PAAS;Pan American Silver;CA;Materials;Silver
+AG;Silver;Upstream;AG;First Majestic;CA;Materials;Silver
+HL;Silver;Upstream;HL;Hecla;US;Materials;Silver
+FSM;Silver;Upstream;FSM;Fortuna Mining;CA;Materials;Precious Metals
+MAG;Silver;Upstream;MAG;MAG Silver;CA;Materials;Silver
+SILJ;Silver;Upstream;SILJ;Junior Silver Miners ETF;US;ETF;Silver Miners
+SIL;Silver;Upstream;SIL;Global X Silver Miners ETF;US;ETF;Silver Miners
+
+# SILVER — Downstream (ETFs)
+SLV;Silver;Downstream;SLV;iShares Silver Trust;US;ETF;Silver
+PSLV;Silver;Downstream;PSLV;Sprott Physical Silver;US/CA;ETF;Silver
+
+# =========================
+# COPPER — Upstream (miners)
+FCX;Copper;Upstream;FCX;Freeport-McMoRan;US;Materials;Copper
+SCCO;Copper;Upstream;SCCO;Southern Copper;US;Materials;Copper
+TECK;Copper;Upstream;TECK;Teck Resources;CA;Materials;Base Metals
+HBM;Copper;Upstream;HBM;Hudbay;CA;Materials;Copper
+TRQ;Copper;Upstream;TRQ;Turquoise Hill;CA;Materials;Copper
+LUN;Copper;Upstream;LUN.TO;Lundin Mining;CA;Materials;Copper
+FM;Copper;Upstream;FM.TO;First Quantum;CA;Materials;Copper
+IVN;Copper;Upstream;IVN.TO;Ivanhoe Mines;CA;Materials;Copper
+ANTO;Copper;Upstream;ANTO.L;Antofagasta;UK;Materials;Copper
+GLEN;Copper;Upstream;GLEN.L;Glencore;UK;Materials;Base Metals
+BHP;Copper;Upstream;BHP;BHP;AU/Global;Materials;Diversified
+RIO;Copper;Upstream;RIO;Rio Tinto;UK/Global;Materials;Diversified
+BOL;Copper;Upstream;BOL.ST;Boliden;SE;Materials;Metals & Mining
+
+# COPPER — Midstream (metals/mining baskets)
+XME;Copper;Midstream;XME;SPDR Metals & Mining ETF;US;ETF;Metals & Mining
+COPX;Copper;Midstream;COPX;Global X Copper Miners ETF;US;ETF;Copper Miners
+PICK;Copper;Midstream;PICK;iShares Global Metals & Mining;US;ETF;Metals & Mining
+
+# COPPER — Downstream (electrical / industrial demand proxy)
+ETN;Copper;Downstream;ETN;Eaton;US;Industrials;Electrical Equipment
+EMR;Copper;Downstream;EMR;Emerson;US;Industrials;Industrial
+HUBB;Copper;Downstream;HUBB;Hubbell;US;Industrials;Electrical
+SIEM;Copper;Downstream;SIE.DE;Siemens;DE;Industrials;Industrial
+ABB;Copper;Downstream;ABBN.SW;ABB Ltd;CH;Industrials;Electrical
+PRY;Copper;Downstream;PRY.MI;Prysmian;IT;Industrials;Wires & Cables
+NKT;Copper;Downstream;NKT.CO;NKT;DK;Industrials;Cables
+
+# =========================
+# URANIUM — Upstream
+CCJ;Uranium;Upstream;CCJ;Cameco;CA;Energy;Uranium
+UEC;Uranium;Upstream;UEC;Uranium Energy Corp;US;Energy;Uranium
+UUUU;Uranium;Upstream;UUUU;Energy Fuels;US;Energy;Uranium
+DNN;Uranium;Upstream;DNN;Denison Mines;CA;Energy;Uranium
+NXE;Uranium;Upstream;NXE;NexGen Energy;CA;Energy;Uranium
+PALAF;Uranium;Upstream;PDN.AX;Paladin Energy;AU;Energy;Uranium
+BOE;Uranium;Upstream;BOE.AX;Boss Energy;AU;Energy;Uranium
+LOT;Uranium;Upstream;LOT.AX;Lotus Resources;AU;Energy;Uranium
+
+# URANIUM — Midstream (fuel cycle / baskets)
+URA;Uranium;Midstream;URA;Global X Uranium ETF;US;ETF;Uranium
+URNM;Uranium;Midstream;URNM;Sprott Uranium Miners ETF;US;ETF;Uranium
+SRUUF;Uranium;Downstream;U.UN.TO;Sprott Physical Uranium Trust;CA;ETF;Uranium
+
+# URANIUM — Downstream (utilities/nuclear operators proxies)
+CEG;Uranium;Downstream;CEG;Constellation Energy;US;Utilities;Power
+EDR;Uranium;Downstream;EDF.PA;EDF;FR;Utilities;Utilities
+EON;Uranium;Downstream;EOAN.DE;E.ON;DE;Utilities;Utilities
+
+# =========================
+# BROAD ENERGY / SERVICES ETFs (optional helpers)
+XLE;Oil;Midstream;XLE;Energy Select Sector SPDR;US;ETF;Energy
+XOP;Oil;Upstream;XOP;SPDR Oil & Gas E&P;US;ETF;E&P
+OIH;Oil;Upstream;OIH;VanEck Oil Services;US;ETF;Services
+IEO;Oil;Upstream;IEO;iShares US Oil & Gas E&P;US;ETF;E&P
+AMLP;Oil;Midstream;AMLP;Alerian MLP ETF;US;ETF;Midstream
+# =========================
+# OIL — Upstream (E&P)
+XOM;Oil;Upstream;XOM;Exxon Mobil;US;Energy;Integrated Oil & Gas
+CVX;Oil;Upstream;CVX;Chevron;US;Energy;Integrated Oil & Gas
+COP;Oil;Upstream;COP;ConocoPhillips;US;Energy;E&P
+OXY;Oil;Upstream;OXY;Occidental;US;Energy;E&P
+EOG;Oil;Upstream;EOG;EOG Resources;US;Energy;E&P
+PXD;Oil;Upstream;PXD;Pioneer Natural Resources;US;Energy;E&P
+DVN;Oil;Upstream;DVN;Devon Energy;US;Energy;E&P
+APA;Oil;Upstream;APA;APA Corp;US;Energy;E&P
+HES;Oil;Upstream;HES;Hess;US;Energy;E&P
+MRO;Oil;Upstream;MRO;Marathon Oil;US;Energy;E&P
+CNQ;Oil;Upstream;CNQ.TO;Canadian Natural;CA;Energy;E&P
+SU;Oil;Upstream;SU.TO;Suncor;CA;Energy;Integrated Oil & Gas
+CVE;Oil;Upstream;CVE.TO;Cenovus;CA;Energy;E&P
+OVV;Oil;Upstream;OVV;Ovintiv;US/CA;Energy;E&P
+EQNR;Oil;Upstream;EQNR.OL;Equinor;NO;Energy;Integrated Oil & Gas
+VAR;Oil;Upstream;VAR.OL;Vår Energi;NO;Energy;E&P
+AKRBP;Oil;Upstream;AKRBP.OL;Aker BP;NO;Energy;E&P
+DNO;Oil;Upstream;DNO.OL;DNO;NO;Energy;E&P
+BP;Oil;Upstream;BP;BP plc;UK;Energy;Integrated Oil & Gas
+SHEL;Oil;Upstream;SHEL;Shell;UK;Energy;Integrated Oil & Gas
+TTE;Oil;Upstream;TTE;TotalEnergies;EU;Energy;Integrated Oil & Gas
+EQNR-ADR;Oil;Upstream;EQNR;Equinor ADR;US;Energy;Integrated Oil & Gas
+
+# OIL — Midstream (pipelines/transport/LNG)
+KMI;Oil;Midstream;KMI;Kinder Morgan;US;Energy;Midstream
+WMB;Oil;Midstream;WMB;Williams;US;Energy;Midstream
+ET;Oil;Midstream;ET;Energy Transfer;US;Energy;Midstream
+EPD;Oil;Midstream;EPD;Enterprise Products;US;Energy;Midstream
+MPLX;Oil;Midstream;MPLX;MPLX;US;Energy;Midstream
+ENB;Oil;Midstream;ENB.TO;Enbridge;CA;Energy;Midstream
+TRP;Oil;Midstream;TRP.TO;TC Energy;CA;Energy;Midstream
+PLUGMID;Oil;Midstream;FLNG;FLEX LNG;NO/Global;Energy;LNG Shipping
+GOLAR;Oil;Midstream;GLNG;Golar LNG;NO/Global;Energy;LNG
+
+# OIL — Downstream (refining/marketing)
+VLO;Oil;Downstream;VLO;Valero;US;Energy;Refining
+MPC;Oil;Downstream;MPC;Marathon Petroleum;US;Energy;Refining
+PSX;Oil;Downstream;PSX;Phillips 66;US;Energy;Refining
+HFC;Oil;Downstream;DK;Delek US;US;Energy;Refining/Marketing
+BASF-ENER;Oil;Downstream;BAS.DE;BASF;DE;Materials;Chemicals
+
+# OIL — Services (often leads early-cycle too)
+SLB;Oil;Upstream;SLB;SLB;US;Energy;Oilfield Services
+HAL;Oil;Upstream;HAL;Halliburton;US;Energy;Oilfield Services
+BKR;Oil;Upstream;BKR;Baker Hughes;US;Energy;Oilfield Services
+NOV;Oil;Upstream;NOV;NOV;US;Energy;Oilfield Services
+TEN;Oil;Upstream;TEN.OL;TGS;NO;Energy;Oil Services
+
+# =========================
+# NATGAS — Upstream
+EQT;NatGas;Upstream;EQT;EQT Corp;US;Energy;E&P
+CHK;NatGas;Upstream;CHK;Chesapeake;US;Energy;E&P
+SWN;NatGas;Upstream;SWN;Southwestern;US;Energy;E&P
+AR;NatGas;Upstream;AR;Antero Resources;US;Energy;E&P
+RRC;NatGas;Upstream;RRC;Range Resources;US;Energy;E&P
+COG;NatGas;Upstream;COG;Cabot (Coterra legacy);US;Energy;E&P
+CTRA;NatGas;Upstream;CTRA;Coterra;US;Energy;E&P
+CNX;NatGas;Upstream;CNX;CNX Resources;US;Energy;E&P
+TOU;NatGas;Upstream;TOU.TO;Tourmaline;CA;Energy;E&P
+PEY;NatGas;Upstream;PEY.TO;Peyto;CA;Energy;E&P
+
+# NATGAS — Midstream / LNG
+LNG;NatGas;Midstream;LNG;Cheniere;US;Energy;LNG
+KMI-G;NatGas;Midstream;KMI;Kinder Morgan;US;Energy;Midstream
+WMB-G;NatGas;Midstream;WMB;Williams;US;Energy;Midstream
+ET-G;NatGas;Midstream;ET;Energy Transfer;US;Energy;Midstream
+EPD-G;NatGas;Midstream;EPD;Enterprise Products;US;Energy;Midstream
+
+# NATGAS — Downstream (utilities as “late-cycle” gas demand proxy)
+NEE;NatGas;Downstream;NEE;NextEra;US;Utilities;Electric Utilities
+DUK;NatGas;Downstream;DUK;Duke Energy;US;Utilities;Electric Utilities
+SO;NatGas;Downstream;SO;Southern Co;US;Utilities;Electric Utilities
+NGG;NatGas;Downstream;NGG;National Grid;UK;Utilities;Utilities
+RWE;NatGas;Downstream;RWE.DE;RWE;DE;Utilities;Utilities
+
+# =========================
+# GOLD — Upstream (miners)
+NEM;Gold;Upstream;NEM;Newmont;US;Materials;Gold
+GOLD;Gold;Upstream;GOLD;Barrick;US/CA;Materials;Gold
+AEM;Gold;Upstream;AEM;Agnico Eagle;US/CA;Materials;Gold
+KGC;Gold;Upstream;KGC;Kinross;US/CA;Materials;Gold
+AU;Gold;Upstream;AU;AngloGold Ashanti;Global;Materials;Gold
+GFI;Gold;Upstream;GFI;Gold Fields;Global;Materials;Gold
+HMY;Gold;Upstream;HMY;Harmony;Global;Materials;Gold
+BTG;Gold;Upstream;BTG;B2Gold;CA;Materials;Gold
+WPM;Gold;Upstream;WPM;Wheaton Precious Metals;CA;Materials;Streaming/Royalties
+FNV;Gold;Upstream;FNV;Franco-Nevada;CA;Materials;Streaming/Royalties
+AGI;Gold;Upstream;AGI;Alamos Gold;CA;Materials;Gold
+SSRM;Gold;Upstream;SSRM;SSR Mining;CA;Materials;Gold
+EDV;Gold;Upstream;EDV.TO;Endeavour Mining;UK/CA;Materials;Gold
+ANG;Gold;Upstream;ANG.JO;AngloGold (JSE line);ZA;Materials;Gold
+
+# GOLD — Midstream (equipment/metals services proxies)
+RMD;Gold;Midstream;RSG.L;Randgold legacy proxy;UK;Materials;Metals Services
+NTR;Gold;Midstream;NTR;Nutrien (materials proxy);US/CA;Materials;Materials
+
+# GOLD — Downstream (bullion/ETFs)
+GLD;Gold;Downstream;GLD;SPDR Gold Shares;US;ETF;Gold
+IAU;Gold;Downstream;IAU;iShares Gold Trust;US;ETF;Gold
+PHYS;Gold;Downstream;PHYS;Sprott Physical Gold;US/CA;ETF;Gold
+SGOL;Gold;Downstream;SGOL;Aberdeen Physical Gold;US;ETF;Gold
+GDX;Gold;Upstream;GDX;VanEck Gold Miners ETF;US;ETF;Gold Miners
+GDXJ;Gold;Upstream;GDXJ;VanEck Junior Gold Miners;US;ETF;Gold Miners
+
+# =========================
+# SILVER — Upstream
+PAAS;Silver;Upstream;PAAS;Pan American Silver;CA;Materials;Silver
+AG;Silver;Upstream;AG;First Majestic;CA;Materials;Silver
+HL;Silver;Upstream;HL;Hecla;US;Materials;Silver
+FSM;Silver;Upstream;FSM;Fortuna Mining;CA;Materials;Precious Metals
+MAG;Silver;Upstream;MAG;MAG Silver;CA;Materials;Silver
+SILJ;Silver;Upstream;SILJ;Junior Silver Miners ETF;US;ETF;Silver Miners
+SIL;Silver;Upstream;SIL;Global X Silver Miners ETF;US;ETF;Silver Miners
+
+# SILVER — Downstream (ETFs)
+SLV;Silver;Downstream;SLV;iShares Silver Trust;US;ETF;Silver
+PSLV;Silver;Downstream;PSLV;Sprott Physical Silver;US/CA;ETF;Silver
+
+# =========================
+# COPPER — Upstream (miners)
+FCX;Copper;Upstream;FCX;Freeport-McMoRan;US;Materials;Copper
+SCCO;Copper;Upstream;SCCO;Southern Copper;US;Materials;Copper
+TECK;Copper;Upstream;TECK;Teck Resources;CA;Materials;Base Metals
+HBM;Copper;Upstream;HBM;Hudbay;CA;Materials;Copper
+TRQ;Copper;Upstream;TRQ;Turquoise Hill;CA;Materials;Copper
+LUN;Copper;Upstream;LUN.TO;Lundin Mining;CA;Materials;Copper
+FM;Copper;Upstream;FM.TO;First Quantum;CA;Materials;Copper
+IVN;Copper;Upstream;IVN.TO;Ivanhoe Mines;CA;Materials;Copper
+ANTO;Copper;Upstream;ANTO.L;Antofagasta;UK;Materials;Copper
+GLEN;Copper;Upstream;GLEN.L;Glencore;UK;Materials;Base Metals
+BHP;Copper;Upstream;BHP;BHP;AU/Global;Materials;Diversified
+RIO;Copper;Upstream;RIO;Rio Tinto;UK/Global;Materials;Diversified
+BOL;Copper;Upstream;BOL.ST;Boliden;SE;Materials;Metals & Mining
+
+# COPPER — Midstream (metals/mining baskets)
+XME;Copper;Midstream;XME;SPDR Metals & Mining ETF;US;ETF;Metals & Mining
+COPX;Copper;Midstream;COPX;Global X Copper Miners ETF;US;ETF;Copper Miners
+PICK;Copper;Midstream;PICK;iShares Global Metals & Mining;US;ETF;Metals & Mining
+
+# COPPER — Downstream (electrical / industrial demand proxy)
+ETN;Copper;Downstream;ETN;Eaton;US;Industrials;Electrical Equipment
+EMR;Copper;Downstream;EMR;Emerson;US;Industrials;Industrial
+HUBB;Copper;Downstream;HUBB;Hubbell;US;Industrials;Electrical
+SIEM;Copper;Downstream;SIE.DE;Siemens;DE;Industrials;Industrial
+ABB;Copper;Downstream;ABBN.SW;ABB Ltd;CH;Industrials;Electrical
+PRY;Copper;Downstream;PRY.MI;Prysmian;IT;Industrials;Wires & Cables
+NKT;Copper;Downstream;NKT.CO;NKT;DK;Industrials;Cables
+
+# =========================
+# URANIUM — Upstream
+CCJ;Uranium;Upstream;CCJ;Cameco;CA;Energy;Uranium
+UEC;Uranium;Upstream;UEC;Uranium Energy Corp;US;Energy;Uranium
+UUUU;Uranium;Upstream;UUUU;Energy Fuels;US;Energy;Uranium
+DNN;Uranium;Upstream;DNN;Denison Mines;CA;Energy;Uranium
+NXE;Uranium;Upstream;NXE;NexGen Energy;CA;Energy;Uranium
+PALAF;Uranium;Upstream;PDN.AX;Paladin Energy;AU;Energy;Uranium
+BOE;Uranium;Upstream;BOE.AX;Boss Energy;AU;Energy;Uranium
+LOT;Uranium;Upstream;LOT.AX;Lotus Resources;AU;Energy;Uranium
+
+# URANIUM — Midstream (fuel cycle / baskets)
+URA;Uranium;Midstream;URA;Global X Uranium ETF;US;ETF;Uranium
+URNM;Uranium;Midstream;URNM;Sprott Uranium Miners ETF;US;ETF;Uranium
+SRUUF;Uranium;Downstream;U.UN.TO;Sprott Physical Uranium Trust;CA;ETF;Uranium
+
+# URANIUM — Downstream (utilities/nuclear operators proxies)
+CEG;Uranium;Downstream;CEG;Constellation Energy;US;Utilities;Power
+EDR;Uranium;Downstream;EDF.PA;EDF;FR;Utilities;Utilities
+EON;Uranium;Downstream;EOAN.DE;E.ON;DE;Utilities;Utilities
+
+# =========================
+# BROAD ENERGY / SERVICES ETFs (optional helpers)
+XLE;Oil;Midstream;XLE;Energy Select Sector SPDR;US;ETF;Energy
+XOP;Oil;Upstream;XOP;SPDR Oil & Gas E&P;US;ETF;E&P
+OIH;Oil;Upstream;OIH;VanEck Oil Services;US;ETF;Services
+IEO;Oil;Upstream;IEO;iShares US Oil & Gas E&P;US;ETF;E&P
+AMLP;Oil;Midstream;AMLP;Alerian MLP ETF;US;ETF;Midstream
+# =========================
+# OIL — UPSTREAM (E&P / INTEGRATED / OILFIELD)
+# =========================
+XOM;Oil;Upstream
+CVX;Oil;Upstream
+COP;Oil;Upstream
+OXY;Oil;Upstream
+EOG;Oil;Upstream
+PXD;Oil;Upstream
+DVN;Oil;Upstream
+FANG;Oil;Upstream
+HES;Oil;Upstream
+MPC;Oil;Upstream
+VLO;Oil;Upstream
+PSX;Oil;Upstream
+HAL;Oil;Upstream
+SLB;Oil;Upstream
+BKR;Oil;Upstream
+NOV;Oil;Upstream
+FTI;Oil;Upstream
+CHRD;Oil;Upstream
+APA;Oil;Upstream
+CNQ;Oil;Upstream
+SU;Oil;Upstream
+IMO;Oil;Upstream
+CVE;Oil;Upstream
+
+# =========================
+# OIL — MIDSTREAM (PIPELINES / STORAGE / LNG)
+# =========================
+KMI;Oil;Midstream
+WMB;Oil;Midstream
+OKE;Oil;Midstream
+TRGP;Oil;Midstream
+PAA;Oil;Midstream
+ET;Oil;Midstream
+EPD;Oil;Midstream
+MPLX;Oil;Midstream
+ENB;Oil;Midstream
+TCAN;Oil;Midstream
+LNG;Oil;Midstream
+FLNG;Oil;Midstream
+GLNG;Oil;Midstream
+TELL;Oil;Midstream
+
+# =========================
+# OIL — DOWNSTREAM (REFINING / DISTRIBUTION / SERVICES)
+# =========================
+VLO;Oil;Downstream
+MPC;Oil;Downstream
+PSX;Oil;Downstream
+SUN;Oil;Downstream
+DK;Oil;Downstream
+BP;Oil;Downstream
+SHEL;Oil;Downstream
+TTE;Oil;Downstream
+EQNR;Oil;Downstream
+REP.MC;Oil;Downstream
+ENI.MI;Oil;Downstream
+
+# =========================
+# GOLD — UPSTREAM (MAJORS / ROYALTIES / STREAMERS)
+# =========================
+NEM;Gold;Upstream
+GOLD;Gold;Upstream
+AEM;Gold;Upstream
+WPM;Gold;Upstream
+FNV;Gold;Upstream
+RGLD;Gold;Upstream
+KGC;Gold;Upstream
+AU;Gold;Upstream
+HMY;Gold;Upstream
+AGI;Gold;Upstream
+OR;Gold;Upstream
+
+# =========================
+# GOLD — MIDSTREAM (MINERS/PRODUCERS BASKET PROXIES)
+# =========================
+GDX;Gold;Midstream
+GDXJ;Gold;Midstream
+SIL;Gold;Midstream
+SILJ;Gold;Midstream
+
+# =========================
+# GOLD — DOWNSTREAM (PHYSICAL / BIG LIQUID VEHICLES / EURO UCITS)
+# =========================
+GLD;Gold;Downstream
+IAU;Gold;Downstream
+PHYS;Gold;Downstream
+BAR;Gold;Downstream
+SGOL;Gold;Downstream
+SGLN.L;Gold;Downstream
+SGLD.L;Gold;Downstream
+PHAU.L;Gold;Downstream
+4GLD.DE;Gold;Downstream
+EGLN.L;Gold;Downstream
+
+# =========================
+# COPPER — UPSTREAM (MINERS)
+# =========================
+FCX;Copper;Upstream
+SCCO;Copper;Upstream
+TECK;Copper;Upstream
+HBM;Copper;Upstream
+CS;Copper;Upstream
+IVN;Copper;Upstream
+TGB;Copper;Upstream
+BHP;Copper;Upstream
+RIO;Copper;Upstream
+GLEN.L;Copper;Upstream
+ANTO.L;Copper;Upstream
+BOL.ST;Copper;Upstream
+
+# =========================
+# COPPER — MIDSTREAM (BASKETS / METALS & MINING PROXIES)
+# =========================
+XME;Copper;Midstream
+COPX;Copper;Midstream
+PICK;Copper;Midstream
+
+# =========================
+# COPPER — DOWNSTREAM (INDUSTRIAL USERS / ELECTRIFICATION BENEFICIARIES)
+# =========================
+ETN;Copper;Downstream
+EMR;Copper;Downstream
+HUBB;Copper;Downstream
+AME;Copper;Downstream
+SIE.DE;Copper;Downstream
+ABB;Copper;Downstream
+SU.PA;Copper;Downstream
+VIE.PA;Copper;Downstream
+
+# =========================
+# URANIUM — UPSTREAM (MINERS / PRODUCERS)
+# =========================
+CCJ;Uranium;Upstream
+UEC;Uranium;Upstream
+UUUU;Uranium;Upstream
+NXE;Uranium;Upstream
+DNN;Uranium;Upstream
+PALAF;Uranium;Upstream
+PENMF;Uranium;Upstream
+
+# =========================
+# URANIUM — MIDSTREAM (HOLDING VEHICLES / BASKETS)
+# =========================
+URA;Uranium;Midstream
+URNM;Uranium;Midstream
+HURA.TO;Uranium;Midstream
+
+# =========================
+# URANIUM — DOWNSTREAM (NUCLEAR UTILITIES / OEMs)
+# =========================
+BWXT;Uranium;Downstream
+GE;Uranium;Downstream
+SIE.DE;Uranium;Downstream
+EDF.PA;Uranium;Downstream
+EOAN.DE;Uranium;Downstream
+
+# =========================
+# NAT GAS — UPSTREAM (PRODUCERS)
+# =========================
+XOM;NatGas;Upstream
+EQT;NatGas;Upstream
+CHK;NatGas;Upstream
+SWN;NatGas;Upstream
+RRC;NatGas;Upstream
+AR;NatGas;Upstream
+COG;NatGas;Upstream
+CNX;NatGas;Upstream
+OVV;NatGas;Upstream
+
+# =========================
+# NAT GAS — MIDSTREAM (PIPELINES / LNG)
+# =========================
+KMI;NatGas;Midstream
+WMB;NatGas;Midstream
+ET;NatGas;Midstream
+EPD;NatGas;Midstream
+ENB;NatGas;Midstream
+LNG;NatGas;Midstream
+FLNG;NatGas;Midstream
+
+# =========================
+# NAT GAS — DOWNSTREAM (UTILITIES / POWER BURN)
+# =========================
+NEE;NatGas;Downstream
+DUK;NatGas;Downstream
+SO;NatGas;Downstream
+AEP;NatGas;Downstream
+NG.L;NatGas;Downstream
+RWE.DE;NatGas;Downstream
+
+# =========================
+# POWERGRID — UPSTREAM (CABLES / TRANSFORMERS / ELECTRICAL EQUIPMENT)
+# =========================
+PWR;PowerGrid;Upstream
+ETN;PowerGrid;Upstream
+HUBB;PowerGrid;Upstream
+EMR;PowerGrid;Upstream
+CSL.AX;PowerGrid;Upstream
+PRY.MI;PowerGrid;Upstream
+NEX.PA;PowerGrid;Upstream
+ABB;PowerGrid;Upstream
+SIE.DE;PowerGrid;Upstream
+SU.PA;PowerGrid;Upstream
+VIE.PA;PowerGrid;Upstream
+
+# =========================
+# POWERGRID — MIDSTREAM (UTILITIES / GRID OWNERS)
+# =========================
+NEE;PowerGrid;Midstream
+DUK;PowerGrid;Midstream
+SO;PowerGrid;Midstream
+AEP;PowerGrid;Midstream
+EXC;PowerGrid;Midstream
+ED;PowerGrid;Midstream
+E.ON.DE;PowerGrid;Midstream
+EOAN.DE;PowerGrid;Midstream
+ENEL.MI;PowerGrid;Midstream
+IBE.MC;PowerGrid;Midstream
+NG.L;PowerGrid;Midstream
+
+# =========================
+# POWERGRID — DOWNSTREAM (DATACENTERS / LOAD / CONSUMERS)
+# =========================
+EQIX;PowerGrid;Downstream
+DLR;PowerGrid;Downstream
+IRM;PowerGrid;Downstream
+AMZN;PowerGrid;Downstream
+MSFT;PowerGrid;Downstream
+GOOGL;PowerGrid;Downstream
+META;PowerGrid;Downstream
+
+# =========================
+# SEMIS — UPSTREAM (EQUIPMENT / MATERIALS)
+# =========================
+ASML;Semis;Upstream
+ASML.AS;Semis;Upstream
+AMAT;Semis;Upstream
+LRCX;Semis;Upstream
+KLAC;Semis;Upstream
+TER;Semis;Upstream
+ONTO;Semis;Upstream
+ACMR;Semis;Upstream
+TSM;Semis;Upstream
+TSM.TW;Semis;Upstream
+BESI.AS;Semis;Upstream
+ASM.AS;Semis;Upstream
+IFX.DE;Semis;Upstream
+STMPA.PA;Semis;Upstream
+
+# =========================
+# SEMIS — MIDSTREAM (DESIGNERS / PLATFORM CHIPS)
+# =========================
+NVDA;Semis;Midstream
+AMD;Semis;Midstream
+AVGO;Semis;Midstream
+QCOM;Semis;Midstream
+TXN;Semis;Midstream
+INTC;Semis;Midstream
+ADI;Semis;Midstream
+MCHP;Semis;Midstream
+NXPI;Semis;Midstream
+MRVL;Semis;Midstream
+ARM;Semis;Midstream
+
+# =========================
+# SEMIS — DOWNSTREAM (HYPERSCALERS / HARDWARE / AI DEPLOY)
+# =========================
+MSFT;Semis;Downstream
+AMZN;Semis;Downstream
+GOOGL;Semis;Downstream
+META;Semis;Downstream
+ORCL;Semis;Downstream
+SMCI;Semis;Downstream
+DELL;Semis;Downstream
+HPE;Semis;Downstream
+
+# =========================
+# SHIPPING — UPSTREAM (TANKERS / BULK / CONTAINERS)
+# =========================
+FRO;Shipping;Upstream
+EURN;Shipping;Upstream
+INSW;Shipping;Upstream
+TNK;Shipping;Upstream
+STNG;Shipping;Upstream
+GOGL;Shipping;Upstream
+SBLK;Shipping;Upstream
+ZIM;Shipping;Upstream
+DAC;Shipping;Upstream
+GSL;Shipping;Upstream
+MAERSK-B.CO;Shipping;Upstream
+HLAG.DE;Shipping;Upstream
+
+# =========================
+# SHIPPING — DOWNSTREAM (LOGISTICS / FREIGHT FORWARDERS)
+# =========================
+DSV.CO;Shipping;Downstream
+KNIN.SW;Shipping;Downstream
+DPW.DE;Shipping;Downstream
+EXPD;Shipping;Downstream
+CHRW;Shipping;Downstream
+FDX;Shipping;Downstream
+UPS;Shipping;Downstream
+ticker,commodity_link,value_chain_stage
+XOM,Oil,Upstream
+CVX,Oil,Upstream
+SLB,Oil,Upstream
+GDX,Gold,Upstream
+NEM,Gold,Upstream
+GOLD,Gold,Upstream
+GLD,Gold,Downstream

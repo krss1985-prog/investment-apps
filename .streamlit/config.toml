@@ -1,0 +1,17 @@
+[server]
+# Make Streamlit accessible from network (not just localhost)
+address = "0.0.0.0"
+
+# Default ports
+port = 8501
+
+# Enable CORS for external access
+enableCORS = false
+enableXsrfProtection = false
+
+# Optional: Increase max upload size if needed
+maxUploadSize = 200
+
+[browser]
+# Automatically open browser on start
+gatherUsageStats = false

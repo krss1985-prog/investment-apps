@@ -1,0 +1,32 @@
+services:
+  - type: web
+    name: investment-dashboard
+    env: python
+    plan: starter
+    buildCommand: pip install -r requirements.txt
+    startCommand: streamlit run investment_dashboard.py --server.port $PORT --server.address 0.0.0.0
+    autoDeploy: true
+
+  - type: web
+    name: cycle-mvp-dashboard
+    env: python
+    plan: starter
+    buildCommand: pip install -r requirements.txt
+    startCommand: streamlit run cycle_mvp_dashboard.py --server.port $PORT --server.address 0.0.0.0
+    autoDeploy: true
+
+  - type: web
+    name: russell-invest-dashboard
+    env: python
+    plan: starter
+    buildCommand: pip install -r requirements.txt
+    startCommand: streamlit run russell_invest_dashboard.py --server.port $PORT --server.address 0.0.0.0
+    autoDeploy: true
+
+  - type: web
+    name: main-app
+    env: python
+    plan: starter
+    buildCommand: pip install -r requirements.txt
+    startCommand: streamlit run app.py --server.port $PORT --server.address 0.0.0.0
+    autoDeploy: true
